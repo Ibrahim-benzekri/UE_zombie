@@ -1,0 +1,42 @@
+# --- Unreal Engine 5 Blueprint Project ---
+
+# Build & cache folders
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+DerivedDataCacheBoot/
+DerivedDataCacheBackup/
+
+# Plugins build folders
+Plugins/*/Binaries/
+Plugins/*/Intermediate/
+Plugins/*/Saved/
+
+# Local project files
+.vs/
+.vscode/
+*.suo
+*.user
+*.userprefs
+*.log
+*.tlog
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Backup & temp files
+*.tmp
+*.bak
+*.old
+*.orig
+
+# Generated project files
+*.sln
+*.xcodeproj
+*.xcworkspace
+
+# Optional : ignorer les fichiers de Config locaux (recommandé si plusieurs machines)
+Config/DefaultEditor.ini
+Config/DefaultEditorPerProjectUserSettings.ini
